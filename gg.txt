@@ -1,2 +1,3 @@
 sin(A+B) = sinAcosB + cosAsinB
 cos(A+B) = cosAcosB - sinAsinB
+sin(A-B) = sinAcosB - cosAsinB
